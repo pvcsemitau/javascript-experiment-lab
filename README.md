@@ -73,10 +73,6 @@ The application can be tested using the following operations:
 - Import a previously exported JSON file.
 - Try importing an invalid JSON file.
 
-## 🌐 Live Demo
-
-Coming Soon!
-
 ## 👩‍💻 Author
 
 Developed as part of the JavaScript Experiment Lab practical project.
